@@ -1,0 +1,1 @@
+* [Ubuntu](https://github.com/xmrig/xmrig-nvidia/wiki/Build/Ubuntu)
