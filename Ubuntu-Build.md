@@ -16,7 +16,9 @@ git clone https://github.com/xmrig/xmrig-nvidia.git
 cd xmrig-nvidia
 mkdir build
 cd build
-cmake ..
+cmake .. -DCUDA_ARCH="20;30;50"
 make
 ```
 Please note CUDA 8.0 required to support NVIDIA Pascal GPUs, but nvidia-cuda-dev is 7.5.
+
+`CUDA_ARCH` CMake variable can change a GPU architectures to build, example above skip build arch 60 unsupported by CUDA 7.5.
