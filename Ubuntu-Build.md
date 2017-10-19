@@ -1,6 +1,6 @@
 ## Ubuntu 17.04 Zesty Zapus
 ```bash
-sudo apt-get install git build-essential cmake libuv1-dev nvidia-cuda-dev nvidia-cuda-toolkit gcc-5 g++-5
+sudo apt-get install git build-essential cmake libuv1-dev nvidia-cuda-dev nvidia-cuda-toolkit gcc-5 g++-5 libmicrohttpd-dev
 git clone https://github.com/xmrig/xmrig-nvidia.git
 cd xmrig-nvidia
 mkdir build
@@ -11,7 +11,7 @@ make
 
 ## Ubuntu 16.04 Xenial Xerus
 ```bash
-sudo apt-get install git build-essential cmake libuv1-dev nvidia-cuda-dev nvidia-cuda-toolkit
+sudo apt-get install git build-essential cmake libuv1-dev nvidia-cuda-dev nvidia-cuda-toolkit libmicrohttpd-dev
 git clone https://github.com/xmrig/xmrig-nvidia.git
 cd xmrig-nvidia
 mkdir build
