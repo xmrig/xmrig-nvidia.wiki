@@ -1,1 +1,2 @@
+* [Windows](https://github.com/xmrig/xmrig-nvidia/wiki/Windows-Build)
 * [Ubuntu](https://github.com/xmrig/xmrig-nvidia/wiki/Ubuntu-Build)
