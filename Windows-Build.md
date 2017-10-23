@@ -26,4 +26,24 @@
 
 ### Microhttpd and libuv
 
-- Download prebuilt dependencies https://github.com/xmrig/xmrig-deps/releases and extract it somewhere. 
+- Download prebuilt dependencies https://github.com/xmrig/xmrig-deps/releases and extract it somewhere.
+
+## Compile
+
+- Download and unzip `xmrig-nvidia.zip`
+- Open a command line `cmd`
+- `cd` to your unzipped source code directory
+- Execute the following commands:
+
+```cmd
+mkdir build
+cd build
+cmake .. -G "Visual Studio 15 2017 Win64" -T v140,host=x64 -DUV_INCLUDE_DIR="c:\<path>\msvc2017\libuv\x64\include" -DUV_LIBRARY="c:\<path>\msvc2017\libuv\x64\lib\libuv.lib" -DMHD_INCLUDE_DIR="c:\<path>\msvc2017\libmicrohttpd\x64\include" -DMHD_LIBRARY="c:\<path>\msvc2017\libmicrohttpd\x64\lib\libmicrohttpd.lib"
+```
+
+It will create Visual Studio Solution file **xmrig-nvidia.sln**. Don't forget change Debug to Release build.
+
+## Additional CMake options
+
+* `-DWITH_AEON=OFF` Disable CryptoNight-Lite support.
+* `-DWITH_HTTPD=OFF` Build without built in http server and API.
