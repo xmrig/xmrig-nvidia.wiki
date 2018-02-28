@@ -39,3 +39,4 @@ Please note CUDA 9 not supported Fermi GPUs and CUDA 7.5 not supported Pascal GP
 * `-DWITH_HTTPD=OFF` Build without built in http server and API.
 * `-DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a` Use static libuv version.
 * `-DCUDA_ARCH="20;30;50;60"` Set GPU architecture (semicolon separated list).
+* `-DCUDA_TOOLKIT_ROOT_DIR=` Path to CUDA.
