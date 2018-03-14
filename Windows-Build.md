@@ -14,7 +14,6 @@
 - donwload and install [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads)
 - for minimal install choose `Custom installation options` during the install and select
     - CUDA/Develpment
-    - CUDA/Visual Studio Integration (ignore the warning during the install that VS2017 is not supported)
     - CUDA/Runtime
     - Driver components
 
@@ -38,7 +37,7 @@
 ```cmd
 mkdir build
 cd build
-cmake .. -G "Visual Studio 15 2017 Win64" -T v140,host=x64 -DUV_INCLUDE_DIR="c:\<path>\msvc2015\libuv\x64\include" -DUV_LIBRARY="c:\<path>\msvc2015\libuv\x64\lib\libuv.lib" -DMHD_INCLUDE_DIR="c:\<path>\msvc2015\libmicrohttpd\x64\include" -DMHD_LIBRARY="c:\<path>\msvc2015\libmicrohttpd\x64\lib\libmicrohttpd.lib"
+cmake .. -G "Visual Studio 15 2017 Win64" -T v140,host=x64 -DXMRIG_DEPS=c:\xmrig-deps\msvc2015\x64
 ```
 
 It will create Visual Studio Solution file **xmrig-nvidia.sln**. Don't forget change Debug to Release build.
@@ -47,3 +46,4 @@ It will create Visual Studio Solution file **xmrig-nvidia.sln**. Don't forget ch
 
 * `-DWITH_AEON=OFF` Disable CryptoNight-Lite support.
 * `-DWITH_HTTPD=OFF` Build without built in http server and API.
+* `-DCUDA_TOOLKIT_ROOT_DIR="c:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v8.0"` Use custom CUDA version.
