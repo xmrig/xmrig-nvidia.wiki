@@ -43,6 +43,13 @@ It will create Visual Studio Solution file **xmrig-nvidia.sln**.
 - :warning: Don't forget change Debug to **Release** build.
 - :warning: Depends of you MSVC 2017 version you may require change `host_config.h` in your CUDA installation.
 
+### Edit host_config.h
+Open file `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v9.2\include\crt\host_config.h` and change line 131 to:
+```cpp
+#if _MSC_VER < 1600 || _MSC_VER > 1999
+```
+
+
 ## Additional CMake options
 
 * `-DWITH_AEON=OFF` Disable CryptoNight-Lite support.
